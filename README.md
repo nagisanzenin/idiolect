@@ -133,4 +133,4 @@ Five Claude Code plugins from the same workshop. Most share one habit: *let a de
 
 ## License
 
-MIT. The voices are fictional composites; any resemblance to real persons is coincidental. What you post is yours, on your accounts, under each platform's rules.
+[MITNC-1.0](LICENSE). The voices are fictional composites; any resemblance to real persons is coincidental. What you post is yours, on your accounts, under each platform's rules.
